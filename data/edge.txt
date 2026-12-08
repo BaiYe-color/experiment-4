@@ -1,0 +1,6 @@
+bread,milk,milk
+milk,bread
+
+eggs
+bread
+tea,sugar

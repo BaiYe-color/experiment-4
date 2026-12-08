@@ -1,0 +1,242 @@
+transactions transactions 10000 minCount 2000 frequent 20
+edge transactions 5 minCount 2 frequent 3
+Safe mode is OFF
+MODE=serial TRANSACTIONS=10000 FREQUENT=20
+ELAPSED_SECONDS=0.216
+26/12/08 10:25:21 WARN Utils: Your hostname, baiye-VMware-Virtual-Platform resolves to a loopback address: 127.0.1.1; using 192.168.9.129 instead (on interface ens33)
+26/12/08 10:25:21 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/08 10:25:22 INFO SparkContext: Running Spark version 3.5.9
+26/12/08 10:25:22 INFO SparkContext: OS info Linux, 7.0.0-44-generic, amd64
+26/12/08 10:25:22 INFO SparkContext: Java version 11.0.33.1
+26/12/08 10:25:22 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/08 10:25:22 INFO ResourceUtils: ==============================================================
+26/12/08 10:25:22 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/08 10:25:22 INFO ResourceUtils: ==============================================================
+26/12/08 10:25:22 INFO SparkContext: Submitted application: Lab4 Frequent Itemsets
+26/12/08 10:25:22 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memoryOverhead -> name: memoryOverhead, amount: 384, script: , vendor: , cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 512, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/08 10:25:22 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/08 10:25:22 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/08 10:25:22 INFO SecurityManager: Changing view acls to: baiye
+26/12/08 10:25:22 INFO SecurityManager: Changing modify acls to: baiye
+26/12/08 10:25:22 INFO SecurityManager: Changing view acls groups to: 
+26/12/08 10:25:22 INFO SecurityManager: Changing modify acls groups to: 
+26/12/08 10:25:22 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: baiye; groups with view permissions: EMPTY; users with modify permissions: baiye; groups with modify permissions: EMPTY
+26/12/08 10:25:22 INFO Utils: Successfully started service 'sparkDriver' on port 42801.
+26/12/08 10:25:23 INFO SparkEnv: Registering MapOutputTracker
+26/12/08 10:25:23 INFO SparkEnv: Registering BlockManagerMaster
+26/12/08 10:25:23 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/08 10:25:23 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/08 10:25:23 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/08 10:25:23 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-878f4e4d-3816-4b48-a114-47a6b85f41d8
+26/12/08 10:25:23 INFO MemoryStore: MemoryStore started with capacity 127.2 MiB
+26/12/08 10:25:23 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/08 10:25:23 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/08 10:25:23 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/08 10:25:23 INFO SparkContext: Added JAR file:/home/baiye/experiment4/mining.jar at spark://192.168.9.129:42801/jars/mining.jar with timestamp 1796696722455
+26/12/08 10:25:23 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at localhost/127.0.0.1:8032
+26/12/08 10:25:24 INFO Configuration: resource-types.xml not found
+26/12/08 10:25:24 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/08 10:25:24 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (1536 MB per container)
+26/12/08 10:25:24 INFO Client: Will allocate AM container, with 384 MB memory including 128 MB overhead
+26/12/08 10:25:24 INFO Client: Setting up container launch context for our AM
+26/12/08 10:25:24 INFO Client: Setting up the launch environment for our AM container
+26/12/08 10:25:24 INFO Client: Preparing resources for our AM container
+26/12/08 10:25:24 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/12/08 10:25:27 INFO Client: Uploading resource file:/tmp/spark-38145b32-1eaf-4a05-9d75-ab620c347d8d/__spark_libs__11735910135505089519.zip -> hdfs://localhost:9000/user/baiye/.sparkStaging/application_1796696680591_0001/__spark_libs__11735910135505089519.zip
+26/12/08 10:25:31 INFO Client: Uploading resource file:/tmp/spark-38145b32-1eaf-4a05-9d75-ab620c347d8d/__spark_conf__11676805224284505407.zip -> hdfs://localhost:9000/user/baiye/.sparkStaging/application_1796696680591_0001/__spark_conf__.zip
+26/12/08 10:25:31 INFO SecurityManager: Changing view acls to: baiye
+26/12/08 10:25:31 INFO SecurityManager: Changing modify acls to: baiye
+26/12/08 10:25:31 INFO SecurityManager: Changing view acls groups to: 
+26/12/08 10:25:31 INFO SecurityManager: Changing modify acls groups to: 
+26/12/08 10:25:31 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: baiye; groups with view permissions: EMPTY; users with modify permissions: baiye; groups with modify permissions: EMPTY
+26/12/08 10:25:31 INFO Client: Submitting application application_1796696680591_0001 to ResourceManager
+26/12/08 10:25:31 INFO YarnClientImpl: Submitted application application_1796696680591_0001
+26/12/08 10:25:32 INFO Client: Application report for application_1796696680591_0001 (state: ACCEPTED)
+26/12/08 10:25:32 INFO Client: 
+	 client token: N/A
+	 diagnostics: [周二 12月 08 10:25:32 +0800 2026] Scheduler has assigned a container for AM, waiting for AM container to be launched
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796696731567
+	 final status: UNDEFINED
+	 tracking URL: http://baiye-VMware-Virtual-Platform:8088/proxy/application_1796696680591_0001/
+	 user: baiye
+26/12/08 10:25:38 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> baiye-VMware-Virtual-Platform, PROXY_URI_BASES -> http://baiye-VMware-Virtual-Platform:8088/proxy/application_1796696680591_0001), /proxy/application_1796696680591_0001
+26/12/08 10:25:38 INFO Client: Application report for application_1796696680591_0001 (state: RUNNING)
+26/12/08 10:25:38 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 192.168.9.129
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796696731567
+	 final status: UNDEFINED
+	 tracking URL: http://baiye-VMware-Virtual-Platform:8088/proxy/application_1796696680591_0001/
+	 user: baiye
+26/12/08 10:25:38 INFO YarnClientSchedulerBackend: Application application_1796696680591_0001 has started running.
+26/12/08 10:25:38 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 34547.
+26/12/08 10:25:38 INFO NettyBlockTransferService: Server created on 192.168.9.129:34547
+26/12/08 10:25:38 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/08 10:25:38 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 192.168.9.129, 34547, None)
+26/12/08 10:25:38 INFO BlockManagerMasterEndpoint: Registering block manager 192.168.9.129:34547 with 127.2 MiB RAM, BlockManagerId(driver, 192.168.9.129, 34547, None)
+26/12/08 10:25:38 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 192.168.9.129, 34547, None)
+26/12/08 10:25:38 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 192.168.9.129, 34547, None)
+26/12/08 10:25:38 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /executors/heapHistogram: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /executors/heapHistogram/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:38 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:42 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (192.168.9.129:38396) with ID 1,  ResourceProfileId 0
+26/12/08 10:25:42 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+MASTER=yarn PARTITIONS=4
+MODE=spark TRANSACTIONS=10000 FREQUENT=20
+ELAPSED_SECONDS=23.137
+PASS: transactions serial = Spark = independent Python oracle
+c30fbe7509c1ae1f54a092679ebb30c02b542743fe5db21b73bf7c3dce94ff74  results/transactions-oracle.txt
+c30fbe7509c1ae1f54a092679ebb30c02b542743fe5db21b73bf7c3dce94ff74  results/transactions-serial.txt
+c30fbe7509c1ae1f54a092679ebb30c02b542743fe5db21b73bf7c3dce94ff74  results/transactions-spark.txt
+MODE=serial TRANSACTIONS=5 FREQUENT=3
+ELAPSED_SECONDS=0.030
+26/12/08 10:25:48 WARN Utils: Your hostname, baiye-VMware-Virtual-Platform resolves to a loopback address: 127.0.1.1; using 192.168.9.129 instead (on interface ens33)
+26/12/08 10:25:48 WARN Utils: Set SPARK_LOCAL_IP if you need to bind to another address
+26/12/08 10:25:48 INFO SparkContext: Running Spark version 3.5.9
+26/12/08 10:25:48 INFO SparkContext: OS info Linux, 7.0.0-44-generic, amd64
+26/12/08 10:25:48 INFO SparkContext: Java version 11.0.33.1
+26/12/08 10:25:48 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/08 10:25:48 INFO ResourceUtils: ==============================================================
+26/12/08 10:25:48 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/08 10:25:48 INFO ResourceUtils: ==============================================================
+26/12/08 10:25:48 INFO SparkContext: Submitted application: Lab4 Frequent Itemsets
+26/12/08 10:25:48 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memoryOverhead -> name: memoryOverhead, amount: 384, script: , vendor: , cores -> name: cores, amount: 2, script: , vendor: , memory -> name: memory, amount: 512, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/08 10:25:48 INFO ResourceProfile: Limiting resource is cpus at 2 tasks per executor
+26/12/08 10:25:48 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/08 10:25:48 INFO SecurityManager: Changing view acls to: baiye
+26/12/08 10:25:48 INFO SecurityManager: Changing modify acls to: baiye
+26/12/08 10:25:48 INFO SecurityManager: Changing view acls groups to: 
+26/12/08 10:25:48 INFO SecurityManager: Changing modify acls groups to: 
+26/12/08 10:25:48 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: baiye; groups with view permissions: EMPTY; users with modify permissions: baiye; groups with modify permissions: EMPTY
+26/12/08 10:25:48 INFO Utils: Successfully started service 'sparkDriver' on port 44897.
+26/12/08 10:25:48 INFO SparkEnv: Registering MapOutputTracker
+26/12/08 10:25:48 INFO SparkEnv: Registering BlockManagerMaster
+26/12/08 10:25:48 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/08 10:25:48 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/08 10:25:48 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/08 10:25:48 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-a95f434e-5eca-479d-b807-953d79bafff9
+26/12/08 10:25:48 INFO MemoryStore: MemoryStore started with capacity 127.2 MiB
+26/12/08 10:25:48 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/08 10:25:49 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/08 10:25:49 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/08 10:25:49 INFO SparkContext: Added JAR file:/home/baiye/experiment4/mining.jar at spark://192.168.9.129:44897/jars/mining.jar with timestamp 1796696748328
+26/12/08 10:25:49 INFO DefaultNoHARMFailoverProxyProvider: Connecting to ResourceManager at localhost/127.0.0.1:8032
+26/12/08 10:25:49 INFO Configuration: resource-types.xml not found
+26/12/08 10:25:49 INFO ResourceUtils: Unable to find 'resource-types.xml'.
+26/12/08 10:25:49 INFO Client: Verifying our application has not requested more than the maximum memory capability of the cluster (1536 MB per container)
+26/12/08 10:25:49 INFO Client: Will allocate AM container, with 384 MB memory including 128 MB overhead
+26/12/08 10:25:49 INFO Client: Setting up container launch context for our AM
+26/12/08 10:25:49 INFO Client: Setting up the launch environment for our AM container
+26/12/08 10:25:49 INFO Client: Preparing resources for our AM container
+26/12/08 10:25:49 WARN Client: Neither spark.yarn.jars nor spark.yarn.archive is set, falling back to uploading libraries under SPARK_HOME.
+26/12/08 10:25:50 INFO Client: Uploading resource file:/tmp/spark-26928f0f-3aef-4bfd-9735-05df1309e7a2/__spark_libs__1756138484556785894.zip -> hdfs://localhost:9000/user/baiye/.sparkStaging/application_1796696680591_0002/__spark_libs__1756138484556785894.zip
+26/12/08 10:25:51 INFO Client: Uploading resource file:/tmp/spark-26928f0f-3aef-4bfd-9735-05df1309e7a2/__spark_conf__4620535976944764381.zip -> hdfs://localhost:9000/user/baiye/.sparkStaging/application_1796696680591_0002/__spark_conf__.zip
+26/12/08 10:25:52 INFO SecurityManager: Changing view acls to: baiye
+26/12/08 10:25:52 INFO SecurityManager: Changing modify acls to: baiye
+26/12/08 10:25:52 INFO SecurityManager: Changing view acls groups to: 
+26/12/08 10:25:52 INFO SecurityManager: Changing modify acls groups to: 
+26/12/08 10:25:52 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: baiye; groups with view permissions: EMPTY; users with modify permissions: baiye; groups with modify permissions: EMPTY
+26/12/08 10:25:52 INFO Client: Submitting application application_1796696680591_0002 to ResourceManager
+26/12/08 10:25:52 INFO YarnClientImpl: Submitted application application_1796696680591_0002
+26/12/08 10:25:53 INFO Client: Application report for application_1796696680591_0002 (state: ACCEPTED)
+26/12/08 10:25:53 INFO Client: 
+	 client token: N/A
+	 diagnostics: AM container is launched, waiting for AM container to Register with RM
+	 ApplicationMaster host: N/A
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796696752217
+	 final status: UNDEFINED
+	 tracking URL: http://baiye-VMware-Virtual-Platform:8088/proxy/application_1796696680591_0002/
+	 user: baiye
+26/12/08 10:25:56 INFO YarnClientSchedulerBackend: Add WebUI Filter. org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter, Map(PROXY_HOSTS -> baiye-VMware-Virtual-Platform, PROXY_URI_BASES -> http://baiye-VMware-Virtual-Platform:8088/proxy/application_1796696680591_0002), /proxy/application_1796696680591_0002
+26/12/08 10:25:56 INFO YarnSchedulerBackend$YarnSchedulerEndpoint: ApplicationMaster registered as NettyRpcEndpointRef(spark-client://YarnAM)
+26/12/08 10:25:57 INFO Client: Application report for application_1796696680591_0002 (state: RUNNING)
+26/12/08 10:25:57 INFO Client: 
+	 client token: N/A
+	 diagnostics: N/A
+	 ApplicationMaster host: 192.168.9.129
+	 ApplicationMaster RPC port: -1
+	 queue: default
+	 start time: 1796696752217
+	 final status: UNDEFINED
+	 tracking URL: http://baiye-VMware-Virtual-Platform:8088/proxy/application_1796696680591_0002/
+	 user: baiye
+26/12/08 10:25:57 INFO YarnClientSchedulerBackend: Application application_1796696680591_0002 has started running.
+26/12/08 10:25:57 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 42325.
+26/12/08 10:25:57 INFO NettyBlockTransferService: Server created on 192.168.9.129:42325
+26/12/08 10:25:57 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/08 10:25:57 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 192.168.9.129, 42325, None)
+26/12/08 10:25:57 INFO BlockManagerMasterEndpoint: Registering block manager 192.168.9.129:42325 with 127.2 MiB RAM, BlockManagerId(driver, 192.168.9.129, 42325, None)
+26/12/08 10:25:57 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 192.168.9.129, 42325, None)
+26/12/08 10:25:57 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 192.168.9.129, 42325, None)
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /jobs: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /jobs/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /jobs/job: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /jobs/job/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /stages: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /stages/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /stages/stage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /stages/stage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /stages/pool: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /stages/pool/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /storage: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /storage/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /storage/rdd: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /storage/rdd/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /environment: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /environment/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /executors: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /executors/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /executors/threadDump: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /executors/threadDump/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /executors/heapHistogram: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /executors/heapHistogram/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /static: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /api: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /jobs/job/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /stages/stage/kill: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:57 INFO ServerInfo: Adding filter to /metrics/json: org.apache.hadoop.yarn.server.webproxy.amfilter.AmIpFilter
+26/12/08 10:25:59 INFO YarnSchedulerBackend$YarnDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (192.168.9.129:58258) with ID 1,  ResourceProfileId 0
+26/12/08 10:25:59 INFO YarnClientSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.8
+MASTER=yarn PARTITIONS=4
+MODE=spark TRANSACTIONS=5 FREQUENT=3
+ELAPSED_SECONDS=15.166
+PASS: edge serial = Spark = independent Python oracle
+c0881d76dc6007c4bb7e8f5ac0a79fdb3d2d4ebc4d877161f0fd75bc2645f450  results/edge-oracle.txt
+c0881d76dc6007c4bb7e8f5ac0a79fdb3d2d4ebc4d877161f0fd75bc2645f450  results/edge-serial.txt
+c0881d76dc6007c4bb7e8f5ac0a79fdb3d2d4ebc4d877161f0fd75bc2645f450  results/edge-spark.txt
+ALL_TESTS_PASSED
